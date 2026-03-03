@@ -1,0 +1,34 @@
+import java.applet.Applet;
+import java.awt.Graphics;
+import java.awt.Color;
+
+/*
+<applet code="ShapesApplet" width=400 height=400>
+</applet>
+*/
+
+public class ShapesApplet extends Applet {
+
+    public void paint(Graphics g) {
+
+        // Rectangle
+        g.setColor(Color.RED);
+        g.drawRect(50, 50, 100, 60);
+
+        // Filled Rectangle
+        g.setColor(Color.BLUE);
+        g.fillRect(200, 50, 100, 60);
+
+        // Oval
+        g.setColor(Color.GREEN);
+        g.drawOval(50, 150, 100, 60);
+
+        // Filled Oval (Circle)
+        g.setColor(Color.ORANGE);
+        g.fillOval(200, 150, 80, 80);
+
+        // Line
+        g.setColor(Color.BLACK);
+        g.drawLine(50, 300, 300, 300);
+    }
+}
